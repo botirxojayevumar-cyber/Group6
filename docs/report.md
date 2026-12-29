@@ -25,7 +25,7 @@ Offline tests use fixed payloads and a temporary SQLite database. They cover val
 
 ## Deployment
 
-Dockerfile, compose.yaml, Jenkinsfile and the MySQL init SQL are included. GitHub link: *fill in.* Successful Jenkins build and dashboard screenshot: *attach.*
+Dockerfile, compose.yaml, Jenkinsfile and the MySQL init SQL are included. GitHub link: https://github.com/botirxojayevumar-cyber/Group6. Successful Jenkins build and dashboard screenshot: *attach.*
 
 ## Contributions
 

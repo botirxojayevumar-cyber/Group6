@@ -29,7 +29,12 @@ if git diff --cached --name-only | grep -E '(^|/)\.env$|\.db$|^\.venv/' ; then
   read -r -p "Press Enter to close..."; exit 1
 fi
 if ! git diff --cached --quiet; then
-  git commit -q -m "Cold chain monitoring: MQTT over TLS, Flask dashboard, tests, Docker, Jenkins, RAG agent"
+  if git rev-parse --verify -q HEAD >/dev/null; then
+    MSG="Update docs: team GitHub links and repository link"
+  else
+    MSG="Cold chain monitoring: MQTT over TLS, Flask dashboard, tests, Docker, Jenkins, RAG agent"
+  fi
+  git commit -q -m "$MSG"
 fi
 echo "Files in the commit: $(git ls-files | wc -l | tr -d ' ')"
 git log --oneline -3
