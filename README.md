@@ -9,10 +9,10 @@ Educational real-time dashboard for three simulated refrigerated vehicles. Paho 
 | Member | GitHub | Part they present |
 |---|---|---|
 | Umarxoja Botirxojayev | [botirxojayevumar-cyber](https://github.com/botirxojayevumar-cyber) | Overview and architecture; MQTT over TLS and message validation (`config.py`, `service.py`, `model.py`); live demo |
-| Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | Alarms and excursion time (`analytics.py`); database (`store.py`); charts and dashboard (`plots.py`, `web.py`, `dashboard.js`) |
-| Ozodbek | [ozodbek1412](https://github.com/ozodbek1412) | Tests (`tests/`); Docker and Compose; Jenkins pipeline; RAG agent (`agent.py`, `knowledge/`) |
-| Qobiljon | *add GitHub link* | *fill in* |
-| *fifth member* | *add GitHub link* | *fill in* |
+| Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | Alarms and excursion time (`analytics.py`); database (`store.py`) |
+| Shohruh Anvarjonov | [anvarjonovshoxrux743-dev](https://github.com/anvarjonovshoxrux743-dev) | Dashboard, JSON API and charts (`web.py`, `plots.py`, `templates/`, `dashboard.js`) |
+| Ozodbek Abrolov | [ozodbek1412](https://github.com/ozodbek1412) | Tests (`tests/`); Docker and Compose; Jenkins pipeline; RAG agent (`agent.py`, `knowledge/`) |
+| Qobuljon Aliqulov | *add GitHub link* | *fill in* |
 
 ## Teacher's broker
 
