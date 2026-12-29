@@ -30,7 +30,7 @@ if git diff --cached --name-only | grep -E '(^|/)\.env$|\.db$|^\.venv/' ; then
 fi
 if ! git diff --cached --quiet; then
   if git rev-parse --verify -q HEAD >/dev/null; then
-    MSG="Update docs: team GitHub links and repository link"
+    MSG="Update docs"
   else
     MSG="Cold chain monitoring: MQTT over TLS, Flask dashboard, tests, Docker, Jenkins, RAG agent"
   fi

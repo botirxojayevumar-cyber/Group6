@@ -31,9 +31,9 @@ Dockerfile, compose.yaml, Jenkinsfile and the MySQL init SQL are included. GitHu
 
 | Member | GitHub | Part they present |
 |---|---|---|
-| Umarxoja Botirxojayev | [botirxojayevumar-cyber](https://github.com/botirxojayevumar-cyber) | *fill in* |
-| Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | *fill in* |
-| Ozodbek | [ozodbek1412](https://github.com/ozodbek1412) | *fill in* |
+| Umarxoja Botirxojayev | [botirxojayevumar-cyber](https://github.com/botirxojayevumar-cyber) | Overview and architecture; MQTT over TLS and message validation (`config.py`, `service.py`, `model.py`); live demo |
+| Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | Alarms and excursion time (`analytics.py`); database (`store.py`); charts and dashboard (`plots.py`, `web.py`, `dashboard.js`) |
+| Ozodbek | [ozodbek1412](https://github.com/ozodbek1412) | Tests (`tests/`); Docker and Compose; Jenkins pipeline; RAG agent (`agent.py`, `knowledge/`) |
 | Qobiljon | *add GitHub link* | *fill in* |
 | *fifth member* | *add GitHub link* | *fill in* |
 
