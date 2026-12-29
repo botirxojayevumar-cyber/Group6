@@ -1,0 +1,1 @@
+HTTP smoke test passed: /health, /, /api/status, /api/events

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold Chain Monitor</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div><small>GROUP 06 · CLASSROOM SIMULATION</small><h1>Cold Chain Monitor</h1></div>
+<div id="connection" role="status">Connecting…</div></header>
+<main>
+<p id="updated">No readings received</p>
+<section id="fleet" aria-label="Vehicle telemetry"></section>
+<section class="panel"><h2>Route coordinates</h2><div id="routes">No coordinates yet.</div></section>
+<section class="panel"><h2>Historical charts</h2>
+<label>Vehicle <select id="device"><option>vehicle01</option><option>vehicle02</option><option>vehicle03</option></select></label>
+<label>Range <select id="hours"><option value="1">1 hour</option><option value="24" selected>24 hours</option><option value="168">7 days</option></select></label>
+<div class="charts"><img id="temperature" alt="Historical cargo temperature"><img id="shock_g" alt="Historical shock"><img id="route" alt="Simulated route"></div></section>
+<section class="panel"><h2>Event history</h2><div id="events">No events yet.</div></section>
+</main><footer>Educational synthetic data · Not for industrial control</footer>
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body></html>

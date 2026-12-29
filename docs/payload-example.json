@@ -1,0 +1,19 @@
+{
+  "device_id": "vehicle01",
+  "timestamp": "2026-12-28T07:45:10.421+00:00",
+  "run_id": "1e1b92f95e8d4b2885e6f2a3223d1fb0",
+  "sequence": 328555,
+  "synthetic": true,
+  "temperature_c": 3.91,
+  "humidity_percent": 66.64,
+  "shock_g": 0.36,
+  "tilt_deg": 1.44,
+  "door_open": false,
+  "battery_percent": 89.26,
+  "latitude": 41.02,
+  "longitude": 116.11201,
+  "speed_kmh": 54.91,
+  "refrigeration_active": true,
+  "setpoint_c": 4.0,
+  "cargo_weight_kg": 751.72
+}

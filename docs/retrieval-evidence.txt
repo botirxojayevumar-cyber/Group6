@@ -1,0 +1,20 @@
+
+--- 01_mqtt.md ---
+ Subscription and callbacks
+Use the Paho MQTT Python client with CallbackAPIVersion.VERSION2. Connect asynchronously and run the network loop. Subscribe to group06/# after a successful connection, including on reconnect. The application accepts only group06/coldchain/vehicle01 through vehicle03. on_message receives a topic and bytes payload. Protect shared state with a lock when Flask requests read it while the MQTT loop updates it.
+Source https://eclipse.dev/paho/files/paho.mqtt.python/html/client.html
+
+--- 01_mqtt.md ---
+ TLS connection and reconnect
+The teacher broker mqtt.digi2t.uz uses port 8883 with TLS and anonymous access. Call client.tls_set(cert_reqs=ssl.CERT_REQUIRED) before connect; the system CA certificates verify the broker. client.reconnect_delay_set(min_delay=1, max_delay=30) makes Paho retry after a lost connection, waiting longer each time. on_disconnect marks the dashboard as disconnected; on_connect subscribes again. Broker host, port and TLS come from MQTT_HOST, MQTT_PORT and MQTT_TLS environment variables.
+Source https://eclipse.dev/paho/files/paho.mqtt.python/html/client.html#paho.mqtt.client.Client.tls_set
+
+--- 06_threads.md ---
+ Threads in the application
+Paho loop_start runs the MQTT network loop in a background thread. Flask (or Waitress) serves each HTTP request in its own thread. Both use the same Monitor object: the MQTT thread writes the latest readings and excursion totals, request threads read them for /api/status. Without coordination a request could read half-updated data (a race condition).
+Source https://docs.python.org/3/library/threading.html
+
+--- 02_flask.md ---
+ Thread safety
+The MQTT callback thread and Flask request threads share a Monitor. Use a reentrant lock for updates and snapshots. SQLAlchemy connections are scoped to individual operations and transactions.
+Source https://docs.python.org/3/library/threading.html

@@ -1,0 +1,10 @@
+.git
+.venv
+.runtime
+python-runtime.*
+__pycache__
+.pytest_cache
+.env
+*.db
+*.sqlite*
+artifacts
