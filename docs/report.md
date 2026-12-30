@@ -29,12 +29,12 @@ Dockerfile, compose.yaml, Jenkinsfile and the MySQL init SQL are included. GitHu
 
 ## Contributions
 
-| Member | GitHub | Part they present |
-|---|---|---|
-| Umarxoja Botirxojayev | [botirxojayevumar-cyber](https://github.com/botirxojayevumar-cyber) | Overview and architecture; MQTT over TLS and message validation (`config.py`, `service.py`, `model.py`); live demo |
-| Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | Alarms and excursion time (`analytics.py`); database (`store.py`) |
-| Shohruh Anvarjonov | [anvarjonovshoxrux743-dev](https://github.com/anvarjonovshoxrux743-dev) | Dashboard, JSON API and charts (`web.py`, `plots.py`, `templates/`, `dashboard.js`) |
-| Ozodbek Abrolov | [ozodbek1412](https://github.com/ozodbek1412) | Tests (`tests/`); Docker and Compose; Jenkins pipeline; RAG agent (`agent.py`, `knowledge/`) |
-| Qobuljon Aliqulov | *add GitHub link* | *fill in* |
+| # | Member | GitHub | Part they present |
+|---|---|---|---|
+| 1 | Umarxo'ja Botirxo'jaev | [botirxojayevumar-cyber](https://github.com/botirxojayevumar-cyber) | Introduction; receiving data over MQTT with TLS; settings (`config.py`, `service.py`: start, on_connect, on_message); runs the live demo |
+| 2 | Qobuljon Aliqulov | *add GitHub link* | Message validation and tests (`model.py`, `tests/`) |
+| 3 | Shohruh Anvarjonov | [anvarjonovshoxrux743-dev](https://github.com/anvarjonovshoxrux743-dev) | Live dashboard, threads and JSON API (`service.py`: ingest, snapshot, lock; `web.py`; `dashboard.js`) |
+| 4 | Faxriddin Bo'stonov | [faxriddinbostonov-commits](https://github.com/faxriddinbostonov-commits) | Alarms, database and charts (`analytics.py`, `store.py`, `database/init.sql`, `plots.py`) |
+| 5 | Ozodbek Abrolov | [ozodbek1412](https://github.com/ozodbek1412) | RAG agent, Docker, Jenkins, GitHub and closing (`agent.py`, `knowledge/`, `Dockerfile`, `compose.yaml`, `Jenkinsfile`) |
 
 Each member's commits are visible in the repository history.
